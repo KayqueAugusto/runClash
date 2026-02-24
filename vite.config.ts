@@ -1,8 +1,13 @@
-import { defineConfig } from "vite"; 
+import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import { VitePWA } from "vite-plugin-pwa";
 
 export default defineConfig({
+  server: {
+    host: true,       // expõe na rede local
+    port: 5173,
+  },
+
   plugins: [
     react(),
     VitePWA({
